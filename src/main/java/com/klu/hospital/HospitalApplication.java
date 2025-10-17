@@ -10,7 +10,8 @@ public class HospitalApplication extends SpringBootServletInitializer {
 
     public static void main(String[] args) {
         SpringApplication.run(HospitalApplication.class, args);
-    }
+        System.out.println("Project is running");
+        }
 
     @Override
     protected SpringApplicationBuilder configure(SpringApplicationBuilder builder) {
